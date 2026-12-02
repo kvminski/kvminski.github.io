@@ -14,3 +14,10 @@
   font-size: 2em;
   color: #a4a5a6;
 }
+
+/* Contact heading typography */
+.c-contact-heading {
+  font-size: 1em;
+  line-height: inherit;
+  text-transform: none;
+}
