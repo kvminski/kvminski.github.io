@@ -482,9 +482,6 @@ table,
 fieldset,
 figure,
 pre,
-.c-progress-bar {
-  margin-bottom: 0.55rem;
-}
 
 html {
   font-size: 14px;
@@ -672,15 +669,7 @@ img {
   position: relative;
 }
 
-.o-grid--gallery {
-  margin-right: -1.75rem;
-  margin-bottom: -1.75rem;
-}
 
-.o-grid--gallery [class*="o-grid__col"] {
-  padding-right: 1.75rem;
-  margin-bottom: 1.75rem;
-}
 
 [class*="o-grid__col"] {
   width: 100%;
@@ -1799,14 +1788,7 @@ img {
   overflow-x: hidden;
 }
 
-.c-progress-bar {
-  position: relative;
-  height: 5px;
-}
 
-.c-progress-bar__filler {
-  height: 100%;
-}
 
 .c-header__top,
 .c-header__brand,
@@ -2168,13 +2150,7 @@ img {
   }
 }
 
-.a-progress-bar {
-  width: 0;
-}
 
-.a-progress-bar.in-view {
-  transition: width 1.4s ease-in-out .5s;
-}
 
 .fa-lg {
   font-size: 1.5em;
@@ -2182,15 +2158,7 @@ img {
   vertical-align: -15%;
 }
 
-.nivo-lightbox-theme-default .nivo-lightbox-close {
-  width: 26px;
-  height: 26px;
-}
 
-.nivo-lightbox-theme-default .nivo-lightbox-title {
-  font-family: Lato, "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background: none;
-}
 
 .u-pt-0 {
   padding-top: 0 !important;
@@ -2265,7 +2233,3 @@ img {
 }
 
 /* Skill bar widths */
-.skill-width-30 { width: 30%; }
-.skill-width-40 { width: 40%; }
-.skill-width-70 { width: 70%; }
-.skill-width-80 { width: 80%; }
