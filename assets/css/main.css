@@ -2317,3 +2317,9 @@ img[height] {
 .u-show-xl {
   display: none !important;
 }
+
+/* Skill bar widths */
+.skill-width-30 { width: 30%; }
+.skill-width-40 { width: 40%; }
+.skill-width-70 { width: 70%; }
+.skill-width-80 { width: 80%; }
