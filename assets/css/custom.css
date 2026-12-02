@@ -65,3 +65,27 @@
 .c-work-technologies .c-skill-tags li {
   font-size: .75rem;
 }
+
+/* Personal projects */
+.c-personal-project h3 {
+  font-size: 1.5rem;
+  margin-bottom: .8rem;
+}
+
+.c-personal-project h4 {
+  margin-top: 1.8rem;
+  margin-bottom: .8rem;
+}
+
+.c-project-status {
+  margin-bottom: 1.2rem;
+}
+
+.c-project-status li {
+  color: #e0a80d;
+}
+
+.c-project-note {
+  margin-top: 1.5rem;
+  font-size: .85rem;
+}
