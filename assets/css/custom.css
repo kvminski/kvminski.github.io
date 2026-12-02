@@ -47,3 +47,21 @@
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+
+/* Professional experience */
+.c-work-duties li {
+  margin-bottom: .8rem;
+}
+
+.c-work-duties li:last-child {
+  margin-bottom: 0;
+}
+
+.c-work-technologies {
+  margin-top: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.c-work-technologies .c-skill-tags li {
+  font-size: .75rem;
+}
