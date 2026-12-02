@@ -481,7 +481,9 @@ hr,
 table,
 fieldset,
 figure,
-pre,
+pre {
+  margin-bottom: 0.55rem;
+}
 
 html {
   font-size: 14px;
