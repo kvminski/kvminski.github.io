@@ -70,12 +70,6 @@ hr,
   background: #F8BB10;
 }
 
-/* Preloader */
-.t-preloader__spinner:not(:required):before {
-  border-top-color: #F8BB10;
-  border-bottom-color: #F8BB10;
-}
-
 /* Brand Colors */
 .t-title__first-word {
   color: #939393;
