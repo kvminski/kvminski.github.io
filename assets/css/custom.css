@@ -84,3 +84,24 @@
   margin-top: 1.5rem;
   font-size: .85rem;
 }
+
+/* Language navigation */
+.c-language-switch {
+  display: flex;
+  justify-content: flex-end;
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+.c-language-switch a {
+  color: #bfc0c1;
+  padding: .35rem .5rem;
+}
+.c-language-switch a[aria-current="page"] {
+  color: #e0a80d;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.c-language-switch a:focus-visible {
+  outline: 2px solid #e0a80d;
+  outline-offset: 2px;
+}

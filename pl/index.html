@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+<meta charset="utf-8"/>
+<meta content="default-src 'self'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>Bartosz Kamiński | Inżynier ds. wsparcia technicznego | Testowanie i automatyzacja</title>
+<meta content="Inżynier ds. wsparcia technicznego z ponad 6-letnim doświadczeniem w IT. Wsparcie L2/L3, testowanie oprogramowania, analiza defektów i automatyzacja testów." name="description"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<!-- Self-hosted Lato fonts -->
+<link href="/assets/css/lato.css" rel="stylesheet"/>
+<!-- FontAwesome -->
+<link href="/assets/plugins/font-awesome/css/all.min.css" rel="stylesheet"/>
+<meta content="no-referrer" name="referrer"/>
+<link href="/assets/css/main.css" rel="stylesheet"/>
+<link href="/assets/css/themes.dark.css" rel="stylesheet"/>
+<link href="/assets/css/custom.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://kvminski.github.io/pl/" rel="canonical"/>
+
+    <link rel="alternate" hreflang="en" href="https://kvminski.github.io/">
+    <link rel="alternate" hreflang="pl" href="https://kvminski.github.io/pl/">
+    <link rel="alternate" hreflang="x-default" href="https://kvminski.github.io/">
+</head>
+<body>
+<div class="c-main-container js-main-container" role="main">
+<!-- ################################ -->
+<!-- ############ HEADER ############ -->
+<!-- ################################ -->
+<section class="o-section o-section--header t-section t-section--header">
+<div class="c-header">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header c-header__header t-section__header">
+<div class="c-header__inner-header">
+<div class="c-header__avatar">
+<div class="a-header c-avatar">
+<img alt="Bartosz Kamiński" class="c-avatar__img" fetchpriority="high" height="250" loading="eager" src="/assets/images/header/avatar.webp" srcset="/assets/images/header/avatar.webp 1x, /assets/images/header/avatar@2x.webp 2x" width="250"/>
+</div><!-- /c-avatar -->
+</div><!-- /c-header-avatar -->
+</div><!-- /c-header__inner-header -->
+</header><!-- /o-section__header -->
+<div class="o-section__content c-header__content t-section__content">
+<div class="c-header__inner-content">
+<nav class="c-language-switch" aria-label="Język">
+<a href="/" lang="en" hreflang="en">EN</a>
+<a href="/pl/" lang="pl" hreflang="pl" aria-current="page">PL</a>
+</nav>
+
+<div class="c-header__top">
+<div class="c-header__brand">
+<div class="c-brand">
+<h1 class="c-brand__title t-title">
+<span class="c-brand__sizer">
+<span class="a-header c-brand__first-word t-title__first-word">
+                                                            Bartosz
+                                                        </span>
+<span class="a-header c-brand__second-word t-title__second-word">
+                                                            Kamiński
+                                                        </span>
+</span>
+</h1>
+<h2 class="a-header c-brand__sub-title t-sub-title">
+<span class="c-brand__sizer">
+                                                        Inżynier ds. wsparcia technicznego<br/>Testowanie i automatyzacja
+                                                    </span>
+</h2>
+</div><!-- /c-brand -->
+</div><!-- /c-header__brand -->
+<ul class="c-header__social-buttons c-social-buttons">
+<li class="a-header">
+<a aria-label="LinkedIn" class="c-social-button t-social-button" href="https://www.linkedin.com/in/kvminski/" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-linkedin"></i>
+</a>
+</li>
+<li class="a-header">
+<a aria-label="GitHub" class="c-social-button t-social-button" href="https://github.com/kvminski" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-github"></i>
+</a>
+</li>
+<li class="a-header">
+<a aria-label="Facebook" class="c-social-button t-social-button" href="https://www.facebook.com/kaminski.bartosz.96" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-facebook-f"></i>
+</a>
+</li>
+</ul><!-- /c-header__social-buttons -->
+</div><!-- /c-header__top -->
+<div class="c-header__contact">
+<hr class="a-header c-header__contact-divider"/>
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="a-header o-content">
+<div class="o-content__body">
+<h3 class="c-contact-heading">Lokalizacja</h3>
+<address>
+                                                            Wrocław, Polska
+                                                        </address>
+</div>
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="a-header o-content">
+<div class="o-content__body">
+<h3 class="c-contact-heading">Preferowany tryb pracy</h3>
+<p>Zdalnie / hybrydowo</p>
+</div>
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /c-header__contact -->
+</div><!-- /c-header__inner-content -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</div><!-- /c-header -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ############ INTRO ############# -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Profil zawodowy
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Doświadczenie i specjalizacja.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-content">
+<div class="c-intro">
+<div class="o-content__body">
+<p>
+Inżynier ds. wsparcia technicznego z ponad 6-letnim doświadczeniem zawodowym w IT, w tym w obsłudze platform SaaS, chmurowych środowisk testowych oraz klientów korporacyjnych. Specjalizacja w zakresie wsparcia technicznego L2/L3, analizy defektów oprogramowania oraz wspierania automatyzacji testów z wykorzystaniem Selenium i Appium. Doświadczenie obejmuje również monitorowanie systemów, analizę logów i ustalanie przyczyn problemów, a także odtwarzanie błędów technicznych, weryfikację poprawek oraz współpracę z zespołami QA i Engineering, co wspiera niezawodność produktów i jakość obsługi klientów.
+</p>
+</div>
+</div>
+</div>
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ########## EXPERTISE ########### -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Obszary specjalizacji
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Kluczowe obszary doświadczenia zawodowego.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">01</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Zaawansowane wsparcie techniczne</h3>
+<p>Wsparcie L2/L3 platform SaaS, rozwiązywanie złożonych problemów technicznych, obsługa incydentów i eskalacje do zespołów inżynieryjnych.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">02</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Testowanie oprogramowania i QA</h3>
+<p>Testy funkcjonalne, odtwarzanie i zgłaszanie błędów, weryfikacja poprawek oraz współpraca z zespołami QA.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">03</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Wsparcie automatyzacji testów</h3>
+<p>Diagnozowanie problemów z Selenium i Appium, analiza skryptów testowych i błędów wykonania testów.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">04</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Analiza przyczyn problemów</h3>
+<p>Analiza logów, monitorowanie systemów, diagnostyka techniczna i badanie złożonych problemów z oprogramowaniem.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">05</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>API i integracje korporacyjne</h3>
+<p>Testowanie i diagnostyka REST API, SAML 2.0, SSO oraz integracje systemów tożsamości.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">06</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Dokumentacja techniczna</h3>
+<p>Instrukcje dla klientów, procedury wewnętrzne, dzielenie się wiedzą i wdrażanie nowych pracowników.</p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ############ SKILLS ############ -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Umiejętności techniczne
+                                </h2>
+<div class="o-content__body o-section__description">
+Technologie, narzędzia i praktyczne umiejętności.
+</div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Testowanie i automatyzacja</h3>
+<ul class="c-skill-tags">
+<li>Testy manualne</li>
+<li>Testy funkcjonalne</li>
+<li>Wykonywanie testów</li>
+<li>Selenium</li>
+<li>Appium</li>
+<li>WebdriverIO</li>
+<li>Appium Inspector</li>
+<li>TestComplete</li>
+<li>Zgłaszanie błędów</li>
+<li>Diagnostyka automatyzacji testów</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Wsparcie i diagnostyka</h3>
+<ul class="c-skill-tags">
+<li>Rozwiązywanie problemów technicznych</li>
+<li>Analiza przyczyn problemów</li>
+<li>Analiza logów</li>
+<li>Obsługa incydentów</li>
+<li>Obsługa zgłoszeń</li>
+<li>Zarządzanie SLA</li>
+<li>Dokumentacja techniczna</li>
+<li>Grafana</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">API i integracje</h3>
+<ul class="c-skill-tags">
+<li>REST API</li>
+<li>Testowanie API</li>
+<li>Postman</li>
+<li>Swagger</li>
+<li>SAML 2.0</li>
+<li>Integracja SSO</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Programowanie i formaty danych</h3>
+<ul class="c-skill-tags">
+<li>JavaScript</li>
+<li>Node.js</li>
+<li>Lua</li>
+<li>SQL (podstawy)</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JSON</li>
+<li>XML</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Narzędzia i platformy</h3>
+<ul class="c-skill-tags">
+<li>Jira</li>
+<li>Confluence</li>
+<li>Salesforce</li>
+<li>Git</li>
+<li>Jenkins</li>
+<li>VS Code</li>
+<li>Auth0</li>
+<li>Datadog</li>
+<li>Chrome DevTools</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Systemy operacyjne i środowiska</h3>
+<ul class="c-skill-tags">
+<li>Windows</li>
+<li>Windows Server (podstawowa administracja)</li>
+<li>Linux</li>
+<li>macOS</li>
+<li>Android</li>
+<li>iOS</li>
+<li>Środowiska testowe i produkcyjne</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content c-skill-group">
+<h3 class="t-primary-color">Metodyki i narzędzia AI</h3>
+<ul class="c-skill-tags">
+<li>Agile/Scrum</li>
+<li>ChatGPT</li>
+<li>Gemini</li>
+<li>Cursor</li>
+<li>Claude Code</li>
+</ul>
+</div>
+</div><!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ########## EXPERIENCE ########## -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Doświadczenie zawodowe
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Przebieg kariery zawodowej.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content u-pb-0">
+<div class="a-experience-timeline c-timeline t-border-color">
+<div class="c-timeline__item">
+<div class="c-timeline__point t-timeline__point t-primary-bg"></div>
+<div class="o-content">
+<div class="o-grid">
+<div class="o-grid__col-md-5">
+<div class="c-work__timeframe">08.2022 – 11.2026</div>
+<h3 class="c-work__heading">Główny specjalista ds. wsparcia technicznego</h3>
+<h4 class="c-work__title">SmartBear / Persistent Systems</h4>
+<div class="c-work-technologies">
+<p><strong>Technologie</strong></p>
+<ul class="c-skill-tags">
+<li>BitBar</li>
+<li>TestComplete</li>
+<li>Selenium</li>
+<li>Appium</li>
+<li>REST API</li>
+<li>Auth0</li>
+<li>SAML 2.0</li>
+<li>Grafana</li>
+<li>Jira</li>
+<li>Salesforce</li>
+<li>Git</li>
+</ul>
+</div>
+</div>
+<div class="o-grid__col-md-7">
+<ul class="c-work-duties">
+<li><strong>Zaawansowane wsparcie techniczne (L2/L3):</strong> Obsługa klientów platform SaaS do testowania aplikacji internetowych i mobilnych (BitBar i CrossBrowserTesting). Analiza złożonych problemów i logów oraz współpraca z zespołem Engineering przy ich rozwiązywaniu w ramach SLA.</li>
+<li><strong>Diagnostyka automatyzacji testów:</strong> Wsparcie klientów korzystających z Selenium i Appium, analiza błędów skryptów oraz modyfikowanie przykładów kodu w różnych językach. Rozwiązywanie problemów z kompatybilnością przeglądarek i konfiguracją urządzeń mobilnych.</li>
+<li><strong>Analiza błędów oprogramowania i współpraca z QA:</strong> Odtwarzanie i dokumentowanie błędów zgłaszanych przez klientów, współpraca z QA i Engineering przy analizie defektów oraz weryfikacji poprawek przed wdrożeniem produkcyjnym.</li>
+<li><strong>Integracje SSO i uwierzytelnianie:</strong> Wsparcie klientów korporacyjnych przy wdrażaniu SSO, konfiguracji SAML 2.0 i diagnozowaniu integracji z Microsoft Entra ID, Okta, OneLogin i PingFederate we współpracy z zespołem DevOps.</li>
+<li><strong>Obsługa żądań REST API i zarządzanie danymi:</strong> Przygotowywanie gotowych żądań API do rejestracji użytkowników, uruchamiania testów, pobierania wyników i filtrowania danych. Pomoc w analizie odpowiedzi API, usuwaniu błędów żądań i dostosowywaniu ich do potrzeb klientów.</li>
+<li><strong>Monitorowanie i utrzymanie platformy:</strong> Monitorowanie urządzeń testowych i infrastruktury chmurowej pod kątem łączności, dostępu do sieci, poziomu baterii i dostępności testów. Rozwiązywanie problemów z urządzeniami, ich restartowanie i eskalowanie awarii platformy do zespołów Development.</li>
+<li><strong>Dokumentacja techniczna i dzielenie się wiedzą:</strong> Tworzenie instrukcji dla klientów, materiałów do rozwiązywania problemów oraz wewnętrznych procedur wsparcia. Wspieranie wdrażania nowych członków zespołu i dzielenie się wiedzą techniczną.</li>
+</ul>
+</div>
+</div><!-- /o-grid -->
+</div><!-- /o-content -->
+</div><!-- /c-timeline__item -->
+<div class="c-timeline__item">
+<div class="c-timeline__point t-timeline__point t-primary-bg"></div>
+<div class="o-content">
+<div class="o-grid">
+<div class="o-grid__col-md-5">
+<div class="c-work__timeframe">05.2021 – 07.2022</div>
+<h3 class="c-work__heading">Młodszy specjalista ds. systemów IT</h3>
+<h4 class="c-work__title">Medipe</h4>
+</div>
+<div class="o-grid__col-md-7">
+<ul class="c-work-duties">
+<li><strong>Wsparcie techniczne IT (L1):</strong> Zapewnianie pracownikom bieżącego wsparcia IT w zakresie komputerów, sprzętu i aplikacji firmowych. Diagnozowanie problemów technicznych i pomoc w codziennej pracy.</li>
+<li><strong>Testowanie oprogramowania i zgłaszanie defektów:</strong> Przeprowadzanie testów manualnych aplikacji, identyfikowanie i zgłaszanie błędów oraz weryfikacja poprawek we współpracy z programistami.</li>
+<li><strong>Administracja bazami danych i utrzymanie systemów:</strong> Zarządzanie bazami danych, modyfikowanie szablonów dokumentów z wykorzystaniem HTML/CSS oraz wspieranie usprawnień systemów.</li>
+<li><strong>Dokumentacja techniczna i szkolenia:</strong> Tworzenie i tłumaczenie dokumentacji technicznej (PL/EN), przygotowywanie instrukcji użytkownika oraz prowadzenie szkoleń z obsługi platform wewnętrznych.</li>
+</ul>
+</div>
+</div><!-- /o-grid -->
+</div><!-- /o-content -->
+</div><!-- /c-timeline__item -->
+<div class="c-timeline__item">
+<div class="c-timeline__point t-timeline__point t-primary-bg"></div>
+<div class="o-content">
+<div class="o-grid">
+<div class="o-grid__col-md-5">
+<div class="c-work__timeframe">03.2020 – 04.2021</div>
+<h3 class="c-work__heading">Specjalista ds. Service Desk</h3>
+<h4 class="c-work__title">Hemmersbach Central Support</h4>
+</div>
+<div class="o-grid__col-md-7">
+<ul class="c-work-duties">
+<li><strong>Obsługa zgłoszeń IT:</strong> Obsługa zgłoszeń serwisowych i incydentów IT zgodnie z praktykami ITIL, monitorowanie realizacji ustalonych czasów SLA, prowadzenie dokumentacji zgłoszeń oraz przekazywanie ich do odpowiednich zespołów.</li>
+<li><strong>Koordynacja klientów i techników terenowych:</strong> Koordynowanie kontaktu między klientami międzynarodowymi a technikami IT pracującymi w terenie, wspieranie rozwiązywania problemów, organizowanie pomocy na miejscu oraz usprawnianie obsługi zgłoszeń.</li>
+</ul>
+</div>
+</div><!-- /o-grid -->
+</div><!-- /o-content -->
+</div><!-- /c-timeline__item -->
+<div class="c-timeline__item">
+<div class="c-timeline__point t-timeline__point t-primary-bg"></div>
+<div class="o-content">
+<div class="o-grid">
+<div class="o-grid__col-md-5">
+<div class="c-work__timeframe">08.2019 – 02.2020</div>
+<h3 class="c-work__heading">Technik IT</h3>
+<h4 class="c-work__title">Hemmersbach GmbH &amp; Co. KG</h4>
+</div>
+<div class="o-grid__col-md-7">
+<ul class="c-work-duties">
+<li><strong>Organizacja pracy zespołu i obsługa IT:</strong> Nadzór nad trzyosobowym zespołem techników, koordynowanie codziennych zadań, przygotowywanie sprzętu, wdrażanie urządzeń oraz kontrola jakości instalacji.</li>
+<li><strong>Obsługa sprzętu i systemów:</strong> Instalowanie, konfigurowanie i diagnozowanie problemów z komputerami firmowymi, laptopami, tabletami, stacjami dokującymi oraz podstawową infrastrukturą sieciową.</li>
+</ul>
+</div>
+</div><!-- /o-grid -->
+</div><!-- /o-content -->
+</div><!-- /c-timeline__item -->
+</div><!-- /c-timeline -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ########### EDUCATION ########## -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Wykształcenie
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Przebieg edukacji.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content u-pt-0">
+<div class="o-content">
+<div class="a-education-timeline c-timeline t-border-color o-section__full-top-space">
+<div class="c-timeline__end t-border-color"></div>
+<div class="c-timeline__item">
+<div class="c-timeline__point t-timeline__point t-primary-bg"></div>
+<div class="o-content">
+<div class="o-grid">
+<div class="o-grid__col-md-5">
+<div class="c-work__timeframe">
+                                                        2012 – 2016
+                                                    </div>
+<h3 class="c-work__heading">
+                                                        Technik informatyk
+                                                    </h3>
+<h4 class="c-work__title">
+                                                        Zespół Szkół nr 1 we Wrocławiu
+                                                    </h4>
+<div class="c-work__location">
+                                                        Wrocław, Polska
+                                                    </div>
+</div>
+</div><!-- /o-grid -->
+</div><!-- /o-content -->
+</div><!-- /c-timeline__item -->
+</div><!-- /c-timeline -->
+</div><!-- /o-content -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ########## LANGUAGES ########### -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Języki
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Znajomość języków.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">
+                                                01
+                                            </div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Polski</h3>
+<p>Ojczysty
+                                            </p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-media o-media--block o-content">
+<div class="o-media__figure">
+<div class="c-number t-primary-color">
+                                                02
+                                            </div>
+</div>
+<div class="o-media__body o-content__body">
+<h3>Angielski</h3>
+<p>B2 – poziom średnio zaawansowany (w mowie i piśmie)
+                                            </p>
+</div>
+</div><!-- /o-media o-content -->
+</div><!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ########## PROFESSIONAL STRENGTHS ########## -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">Kompetencje zawodowe</h2>
+<div class="o-content__body o-section__description">
+Cechy osobiste i podejście do pracy.
+</div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="o-content">
+<div class="o-media o-media--block">
+<div class="o-media__figure">
+<div class="c-profile__icon">
+<i aria-hidden="true" class="fa-solid fa-lg fa-book-open"></i>
+</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3 class="t-primary-color">Ciągły rozwój i poszerzanie wiedzy</h3>
+<p>Rozwijanie wiedzy technicznej oraz poznawanie nowych narzędzi, technologii i praktyk testowania.</p>
+</div>
+</div><!-- /o-media -->
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content">
+<div class="o-media o-media--block">
+<div class="o-media__figure">
+<div class="c-profile__icon">
+<i aria-hidden="true" class="fa-solid fa-lg fa-lightbulb"></i>
+</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3 class="t-primary-color">Samodzielne rozwiązywanie problemów</h3>
+<p>Samodzielna analiza problemów technicznych i znajdowanie praktycznych rozwiązań.</p>
+</div>
+</div><!-- /o-media -->
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content">
+<div class="o-media o-media--block">
+<div class="o-media__figure">
+<div class="c-profile__icon">
+<i aria-hidden="true" class="fa-solid fa-lg fa-magnifying-glass"></i>
+</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3 class="t-primary-color">Dbałość o szczegóły</h3>
+<p>Systematyczne podejście do diagnostyki, testowania oprogramowania i dokumentacji.</p>
+</div>
+</div><!-- /o-media -->
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content">
+<div class="o-media o-media--block">
+<div class="o-media__figure">
+<div class="c-profile__icon">
+<i aria-hidden="true" class="fa-solid fa-lg fa-shield-halved"></i>
+</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3 class="t-primary-color">Odpowiedzialność za powierzone zadania</h3>
+<p>Branie odpowiedzialności za zadania i doprowadzanie spraw do rozwiązania.</p>
+</div>
+</div><!-- /o-media -->
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="o-content">
+<div class="o-media o-media--block">
+<div class="o-media__figure">
+<div class="c-profile__icon">
+<i aria-hidden="true" class="fa-solid fa-lg fa-comments"></i>
+</div>
+</div>
+<div class="o-media__body o-content__body">
+<h3 class="t-primary-color">Dzielenie się wiedzą</h3>
+<p>Dzielenie się wiedzą techniczną, dokumentowanie rozwiązań i wspieranie członków zespołu.</p>
+</div>
+</div><!-- /o-media -->
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ############ INTERESTS ############ -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">Zainteresowania</h2>
+<div class="o-content__body o-section__description">
+Poza pracą.
+</div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="o-content">
+<div class="o-content__body">
+<p>Wędkarstwo, gry komputerowe, seriale oraz muzyka.</p>
+<p>Lubię tworzyć poradniki i dokumentację dla społeczności graczy, a także rozwijać projekty związane z grami MMORPG, w tym tworzyć kompletne mapy i misje.</p>
+</div>
+</div><!-- /o-content -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ######## PERSONAL PROJECTS ##### -->
+<!-- ################################ -->
+<section class="o-section t-section">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">Projekty własne</h2>
+<div class="o-content__body o-section__description">
+Praktyczna nauka i rozwój techniczny.
+</div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<article class="o-content c-personal-project">
+<h3 class="t-primary-color">TV Series App</h3>
+<ul class="c-skill-tags c-project-status">
+<li>W trakcie rozwoju</li>
+<li>Rozwój wspierany przez AI</li>
+</ul>
+<p><strong>Projekt edukacyjny i portfolio QA</strong></p>
+<p>Projekt własny poświęcony odkrywaniu seriali, tworzeniu rankingów i analizie danych ze zbiorów IMDb. Jego celem jest rozwijanie praktycznych umiejętności w zakresie testowania oprogramowania, QA i współczesnych procesów wytwarzania oprogramowania.</p>
+<h4 class="t-primary-color">Obecne funkcjonalności</h4>
+<ul class="c-work-duties">
+<li>Import danych IMDb i synchronizacja bazy danych.</li>
+<li>Rankingi i zagregowane statystyki seriali.</li>
+<li>REST API z paginacją i kontrolą stanu usługi.</li>
+<li>Responsywny interfejs React z obsługą ładowania, błędów i braku danych.</li>
+<li>Automatyczne testy regresji backendu i frontendu.</li>
+</ul>
+<h4 class="t-primary-color">QA i testowanie</h4>
+<p>Testy jednostkowe, integracyjne, API, komponentów i regresji, weryfikacja manualna oraz pomiar pokrycia kodu frontendu testami.</p>
+<h4 class="t-primary-color">Wykorzystywane technologie</h4>
+<ul class="c-skill-tags">
+<li>JavaScript</li>
+<li>Node.js</li>
+<li>PostgreSQL</li>
+<li>Docker Compose</li>
+<li>Express.js</li>
+<li>REST API</li>
+<li>React</li>
+<li>Vite</li>
+<li>Vitest</li>
+<li>React Testing Library</li>
+<li>Node.js Test Runner</li>
+<li>ESLint</li>
+<li>Git</li>
+</ul>
+<h4 class="t-primary-color">Podejście do rozwoju projektu</h4>
+<p>Projekt rozwijany przy znacznym wsparciu AI. Mój udział obejmuje definiowanie wymagań, podejmowanie decyzji technicznych, wykonywanie testów, analizę problemów i weryfikację działania aplikacji.</p>
+<p class="c-project-note">Obecnie działa lokalnie · Aktywny rozwój</p>
+</article>
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+<!-- ################################ -->
+<!-- ############ FOOTER ############ -->
+<!-- ################################ -->
+<section class="o-section t-section o-section--footer">
+<div class="o-section__header-bg t-section__header"></div>
+<div class="o-section__content-bg t-section__content"></div>
+<div class="o-container">
+<div class="o-section__container">
+<header class="o-section__header t-section__header">
+<div class="o-content">
+<h2 class="o-section__heading">
+                                    Kontakt
+                                </h2>
+<div class="o-content__body o-section__description">
+                                    Dane kontaktowe i profile.
+                                </div>
+</div>
+</header><!-- /o-section__header -->
+<div class="o-section__content t-section__content">
+<div class="c-footer__contact">
+<div class="o-grid">
+<div class="o-grid__col-sm-6">
+<div class="a-header o-content">
+<div class="o-content__body">
+<h3 class="c-contact-heading">Lokalizacja</h3>
+<address>
+                                                        Wrocław, Polska
+                                                    </address>
+</div>
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<!-- /o-grid__col -->
+<div class="o-grid__col-sm-6">
+<div class="a-header o-content">
+<div class="o-content__body">
+<a class="t-link-container" href="https://kvminski.github.io/pl/" rel="noopener noreferrer" target="_blank">
+<h3 class="c-contact-heading">Strona WWW</h3>
+<p>
+<span class="t-link-container__item--blended">kvminski.github.io/pl/</span>
+</p>
+</a><!-- /o-link-container -->
+</div>
+</div><!-- /o-content -->
+</div><!-- /o-grid__col -->
+<!-- /o-grid__col -->
+</div><!-- /o-grid -->
+</div><!-- /c-footer__contact -->
+<hr class="c-footer__contact-divider"/>
+<div class="o-content">
+<div class="c-footer__bottom">
+<div class="c-footer__brand">
+<div class="c-brand">
+<div class="o-content__body">
+<p class="c-brand__title t-title c-footer__name">
+<span class="c-brand__sizer c-brand__sizer--sm">
+<span class="a-footer c-brand__first-word t-title__first-word">
+                                                                Bartosz
+                                                            </span>
+<span class="a-footer c-brand__second-word t-title__second-word">
+                                                                Kamiński
+                                                            </span>
+</span>
+</p>
+</div><!-- /o-content__body -->
+</div><!-- /c-brand -->
+</div><!-- /c-footer__brand -->
+<ul class="c-footer__social-buttons c-social-buttons o-content__body">
+<li class="a-footer">
+<a aria-label="LinkedIn" class="c-social-button t-social-button" href="https://www.linkedin.com/in/kvminski/" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-linkedin"></i>
+</a>
+</li>
+<li class="a-footer">
+<a aria-label="GitHub" class="c-social-button t-social-button" href="https://github.com/kvminski" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-github"></i>
+</a>
+</li>
+<li class="a-footer">
+<a aria-label="Facebook" class="c-social-button t-social-button" href="https://www.facebook.com/kaminski.bartosz.96" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-lg fa-facebook-f"></i>
+</a>
+</li>
+</ul><!-- /c-footer__social-buttons -->
+</div><!-- /c-footer__bottom -->
+</div><!-- /o-content -->
+</div><!-- /o-section__content -->
+</div><!-- /o-section__container -->
+</div><!-- /o-container -->
+</section><!-- /o-section -->
+</div><!-- /c-main-container -->
+</body>
+</html>
