@@ -3,7 +3,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8"/>
-<meta content="default-src 'self'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<meta content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
 <title>Bartosz Kamiński | Inżynier ds. wsparcia technicznego | Testowanie i automatyzacja</title>
 <meta content="Inżynier ds. wsparcia technicznego z ponad 6-letnim doświadczeniem w IT. Wsparcie L2/L3, testowanie oprogramowania, analiza defektów i automatyzacja testów." name="description"/>
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
@@ -117,7 +117,7 @@
 <!-- ################################ -->
 <!-- ############ INTRO ############# -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="summary">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -212,7 +212,7 @@ Otwartość na nowe możliwości zawodowe.
 <!-- ################################ -->
 <!-- ########## EXPERTISE ########### -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="expertise">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -325,7 +325,7 @@ Otwartość na nowe możliwości zawodowe.
 <!-- ################################ -->
 <!-- ############ SKILLS ############ -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="skills">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -629,7 +629,7 @@ Technologie, narzędzia i praktyczne umiejętności.
 <!-- ################################ -->
 <!-- ########## EXPERIENCE ########## -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="experience">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -749,7 +749,7 @@ Technologie, narzędzia i praktyczne umiejętności.
 <!-- ################################ -->
 <!-- ########### EDUCATION ########## -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="education">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -798,7 +798,7 @@ Technologie, narzędzia i praktyczne umiejętności.
 <!-- ################################ -->
 <!-- ######## PERSONAL PROJECTS ##### -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="projects">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -1012,7 +1012,7 @@ Praktyczna nauka i rozwój techniczny.
 <!-- ################################ -->
 <!-- ########## LANGUAGES ########### -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="languages">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -1065,7 +1065,7 @@ Praktyczna nauka i rozwój techniczny.
 <!-- ################################ -->
 <!-- ########## PROFESSIONAL STRENGTHS ########## -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="strengths">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -1163,7 +1163,7 @@ Cechy osobiste i podejście do pracy.
 <!-- ################################ -->
 <!-- ############ INTERESTS ############ -->
 <!-- ################################ -->
-<section class="o-section t-section">
+<section class="o-section t-section" id="interests">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -1252,7 +1252,7 @@ Poza pracą.
 <!-- ################################ -->
 <!-- ############ FOOTER ############ -->
 <!-- ################################ -->
-<section class="o-section t-section o-section--footer">
+<section class="o-section t-section o-section--footer" id="contact">
 <div class="o-section__header-bg t-section__header"></div>
 <div class="o-section__content-bg t-section__content"></div>
 <div class="o-container">
@@ -1350,5 +1350,83 @@ Kontakt zawodowy i preferowane formy komunikacji.
 </div><!-- /o-container -->
 </section><!-- /o-section -->
 </div><!-- /c-main-container -->
+
+<nav class="c-scrollspy" aria-label="Nawigacja po sekcjach">
+<ul>
+<li>
+<a href="#summary" aria-label="Profil zawodowy">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Profil zawodowy</span>
+</a>
+</li>
+<li>
+<a href="#career" aria-label="Możliwości zawodowe">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Możliwości zawodowe</span>
+</a>
+</li>
+<li>
+<a href="#expertise" aria-label="Obszary specjalizacji">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Obszary specjalizacji</span>
+</a>
+</li>
+<li>
+<a href="#skills" aria-label="Umiejętności techniczne">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Umiejętności techniczne</span>
+</a>
+</li>
+<li>
+<a href="#experience" aria-label="Doświadczenie zawodowe">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Doświadczenie zawodowe</span>
+</a>
+</li>
+<li>
+<a href="#education" aria-label="Wykształcenie">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Wykształcenie</span>
+</a>
+</li>
+<li>
+<a href="#projects" aria-label="Projekty własne">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Projekty własne</span>
+</a>
+</li>
+<li>
+<a href="#development" aria-label="Rozwój zawodowy">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Rozwój zawodowy</span>
+</a>
+</li>
+<li>
+<a href="#languages" aria-label="Języki">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Języki</span>
+</a>
+</li>
+<li>
+<a href="#strengths" aria-label="Kompetencje zawodowe">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Kompetencje zawodowe</span>
+</a>
+</li>
+<li>
+<a href="#interests" aria-label="Zainteresowania">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Zainteresowania</span>
+</a>
+</li>
+<li>
+<a href="#contact" aria-label="Kontakt">
+<span class="c-scrollspy__dot" aria-hidden="true"></span>
+<span class="c-scrollspy__label" aria-hidden="true">Kontakt</span>
+</a>
+</li>
+</ul>
+</nav>
+<script src="/assets/js/scrollspy.js" defer></script>
 </body>
 </html>
