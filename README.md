@@ -4,6 +4,9 @@ My personal website and professional portfolio, designed to complement my CV and
 
 **Live website:** [kvminski.github.io](https://kvminski.github.io/)
 
+- [English version](https://kvminski.github.io/)
+- [Polish version](https://kvminski.github.io/pl/)
+
 ## About the Project
 
 This website serves as an extension of my traditional CV, providing additional space to present my professional background, technical skills, areas of expertise, and career development goals.
@@ -20,8 +23,11 @@ The website is based on an existing CV template that I have customized, moderniz
 - Career opportunities and professional development goals
 - Personal projects and learning activities
 - Minimalist section navigation with active section tracking
-- Privacy-conscious design without analytics or tracking scripts
-- Lightweight architecture without external JavaScript libraries
+- Privacy-conscious website analytics without cookies
+- Bilingual privacy and analytics information
+- Lightweight architecture without external JavaScript frameworks
+- Locally hosted fonts, icons, and image assets
+- Restrictive Content Security Policy (CSP)
 
 ## Technology Stack
 
@@ -29,10 +35,11 @@ The website is based on an existing CV template that I have customized, moderniz
 |---|---|
 | HTML5 | Website structure and content |
 | CSS3 | Styling and responsive layout |
-| Vanilla JavaScript | Section navigation and active section tracking |
+| Vanilla JavaScript | Section navigation, active section tracking and consent management |
 | Font Awesome | Locally hosted icons |
 | Lato | Locally hosted typography |
 | WebP | Optimized image assets |
+| Cloudflare Web Analytics | Website traffic and performance analytics |
 | Git & GitHub | Version control |
 | GitHub Pages | Static website hosting |
 
@@ -42,14 +49,37 @@ The website has undergone a technical and content modernization process focused 
 
 - Removing outdated libraries and unnecessary dependencies
 - Improving performance, accessibility, and maintainability
-- Reducing external dependencies and improving privacy
-- Implementing Content Security Policy (CSP)
+- Minimizing external dependencies and improving privacy
+- Implementing a restrictive Content Security Policy (CSP)
+- Configuring a privacy-conscious Referrer Policy
 - Optimizing images and locally hosted resources
 - Improving HTML5 compliance and SEO configuration
 - Introducing bilingual content and improved navigation
 - Updating and expanding professional information
+- Integrating lightweight, cookieless website analytics
 
 Both language versions have been validated using the W3C HTML Validator.
+
+## Privacy & Analytics
+
+With explicit visitor consent, the website uses Cloudflare Web Analytics to measure website traffic, understand visitor interest, and monitor website performance.
+
+According to Cloudflare, its Web Analytics service does not use cookies, local storage, or browser fingerprinting to identify visitors.
+
+The analytics integration follows a minimal-dependency approach:
+
+- Cloudflare Web Analytics is the only externally hosted JavaScript resource.
+- Content Security Policy permits only the external script and network destination required for analytics.
+- The `strict-origin` Referrer Policy limits information disclosed through the HTTP Referer header.
+- External links use appropriate security and privacy attributes.
+- Fonts, icons, images, stylesheets, and custom navigation scripts are hosted locally.
+- Analytics is disabled by default and loaded only after consent on the production hostname. The choice is stored locally for 180 days and can be changed in the footer. Browser-level blocking is respected.
+- Privacy information is available in [English](https://kvminski.github.io/privacy/) and [Polish](https://kvminski.github.io/pl/privacy/). Analytics is not loaded on these pages or localhost.
+
+Further information:
+
+- [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/)
+- [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)
 
 ## Development Approach
 

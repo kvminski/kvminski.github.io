@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy">
+    <meta content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy">
     <title>Bartosz Kamiński | Technical Support Engineer | QA &amp; Test Automation</title>
     <meta content="Technical Support Engineer with 6+ years of professional IT experience, including SaaS support, software testing, defect investigation and test automation troubleshooting." name="description">
     <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
@@ -11,7 +11,7 @@
     <link href="assets/css/lato.css" rel="stylesheet">
     <!-- FontAwesome -->
     <link href="assets/plugins/font-awesome/css/all.min.css" rel="stylesheet">
-    <meta content="no-referrer" name="referrer">
+    <meta content="strict-origin" name="referrer">
 
     <link href="assets/css/main.css" rel="stylesheet">
     <link href="assets/css/themes.dark.css" rel="stylesheet">
@@ -1348,6 +1348,9 @@ Professional inquiries and contact preferences.
                                                             </span>
 </span>
 </p>
+
+
+
 </div><!-- /o-content__body -->
 </div><!-- /c-brand -->
 </div><!-- /c-footer__brand -->
@@ -1365,11 +1368,23 @@ Professional inquiries and contact preferences.
 
 </ul><!-- /c-footer__social-buttons -->
 </div><!-- /c-footer__bottom -->
+
+<div class="c-privacy-notice">
+    <p class="c-footer__copyright">&copy; 2026 Bartosz Kamiński. All rights reserved.</p>
+    <div class="c-footer__legal">
+        <a href="/privacy/">Privacy Policy</a>
+        <button type="button" class="c-consent-button" id="analytics-settings" hidden>Analytics Settings</button>
+    </div>
+</div>
+
 </div><!-- /o-content -->
 </div><!-- /o-section__content -->
 </div><!-- /o-section__container -->
 </div><!-- /o-container -->
-</section><!-- /o-section -->
+</section>
+
+
+<!-- /o-section -->
 </div><!-- /c-main-container -->
 
 <nav class="c-scrollspy" aria-label="Section navigation">
@@ -1449,5 +1464,11 @@ Professional inquiries and contact preferences.
 </ul>
 </nav>
 <script src="assets/js/scrollspy.js" defer></script>
+
+<section id="analytics-panel" class="c-consent-panel" aria-labelledby="analytics-heading" hidden>
+<h2 id="analytics-heading">Privacy &amp; Analytics</h2><p>Optional Cloudflare analytics measures website traffic and performance. Refusing does not affect access. <a href="/privacy/">Privacy policy</a>.</p>
+<div class="c-consent-actions"><button type="button" class="c-consent-button" id="analytics-no">Reject</button><button type="button" class="c-consent-button" id="analytics-yes">Accept</button></div>
+</section>
+<script src="/assets/js/analytics-consent.js" defer></script>
 </body>
 </html>
