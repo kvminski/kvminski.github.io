@@ -229,3 +229,9 @@
     transition: none;
   }
 }
+
+/* Keep the active Scrollspy section label visible */
+.c-scrollspy a[aria-current="location"] .c-scrollspy__label {
+    opacity: 1;
+    visibility: visible;
+}
